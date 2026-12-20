@@ -15,6 +15,10 @@
   <a href="#zh-cn">中文</a> | <a href="#english">English</a>
 </p>
 
+**把选题变成能用证据检验的科研问题。** 例如，观察到城市绿地更凉，下一步该怎么区分遮阴和蒸腾的作用？
+
+**Turn a research idea into a testable question.** For example, if urban parks are cooler, what observations would distinguish shade from transpiration? Ask Good Question to compare the hypotheses and propose a first test.
+
 <a id="zh-cn"></a>
 
 ## 中文
