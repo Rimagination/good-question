@@ -5,11 +5,14 @@
 </picture>
 </p>
 
+<div align="center">
+
 # Good Question
 
 [简体中文](./README.md) · **English**
 
-**Turn a research idea into a testable question.** For example, if urban parks are cooler, what observations would distinguish shade from transpiration? Ask Good Question to compare the hypotheses and propose a first test.
+**Turn a research idea into a testable question.**<br>
+For example, if urban parks are cooler, what observations would distinguish shade from transpiration? Ask Good Question to compare the hypotheses and propose a first test.
 
 [Quick start](#quick-start) · [Examples](#examples) · [Limits](#limits) · [References](#references)
 
@@ -18,6 +21,8 @@
   <img alt="Hosts Codex and Claude Code" src="https://img.shields.io/badge/Hosts-Codex%20%7C%20Claude%20Code-D9A441?style=for-the-badge">
   <img alt="Status Active Development" src="https://img.shields.io/badge/Status-Active%20Development-6B8F71?style=for-the-badge">
 </p>
+
+</div>
 
 ## From a Topic to a Test
 

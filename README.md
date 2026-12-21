@@ -5,6 +5,8 @@
 </picture>
 </p>
 
+<div align="center">
+
 # Good Question
 
 **简体中文** · [English](./README.en.md)
@@ -13,7 +15,8 @@
 
 <a id="中文"></a>
 
-**把选题变成能用证据检验的科研问题。** 例如，观察到城市绿地更凉，下一步该怎么区分遮阴和蒸腾的作用？
+**把选题变成能用证据检验的科研问题。**<br>
+例如，观察到城市绿地更凉，下一步该怎么区分遮阴和蒸腾的作用？
 
 [快速开始](#快速开始) · [使用案例](#使用案例) · [能力边界](#能力边界) · [参考文献](#参考文献)
 
@@ -22,6 +25,8 @@
   <img alt="Hosts Codex and Claude Code" src="https://img.shields.io/badge/Hosts-Codex%20%7C%20Claude%20Code-D9A441?style=for-the-badge">
   <img alt="Status Active Development" src="https://img.shields.io/badge/Status-Active%20Development-6B8F71?style=for-the-badge">
 </p>
+
+</div>
 
 ## 从选题到检验
 
