@@ -1,5 +1,15 @@
 # Good Question
 
+**简体中文** · [English](./README.en.md)
+
+<a id="zh-cn"></a>
+
+<a id="中文"></a>
+
+**把选题变成能用证据检验的科研问题。** 例如，观察到城市绿地更凉，下一步该怎么区分遮阴和蒸腾的作用？
+
+[快速开始](#快速开始) · [使用案例](#使用案例) · [能力边界](#能力边界) · [参考文献](#参考文献)
+
 <picture>
   <source srcset="assets/good-question-integrated-banner-1280.webp" type="image/webp">
   <img src="assets/good-question-integrated-banner-1280.png" alt="Good Question hero" width="1280">
@@ -11,52 +21,11 @@
   <img alt="Status Active Development" src="https://img.shields.io/badge/Status-Active%20Development-6B8F71?style=for-the-badge">
 </p>
 
-<p align="center">
-  <a href="#zh-cn">中文</a> | <a href="#english">English</a>
-</p>
+## 从选题到检验
 
-**把选题变成能用证据检验的科研问题。** 例如，观察到城市绿地更凉，下一步该怎么区分遮阴和蒸腾的作用？
+如果两个机制都能解释同一张温度图，最有用的下一步是找一项能区分它们的观测。先看能否从现有数据提出不同预测，再决定补测什么。
 
-**Turn a research idea into a testable question.** For example, if urban parks are cooler, what observations would distinguish shade from transpiration? Ask Good Question to compare the hypotheses and propose a first test.
-
-<a id="zh-cn"></a>
-
-## 中文
-
-`good-question` 是一个帮助研究者梳理和打磨科研问题的 agent skill。
-
-它适合这样的时刻：你有一个方向、一个文献空白、一个 proposal 摘要，或者一堆看起来都能做的想法，但还不确定哪个问题真正值得投入。它不会只给你一串灵感，而是帮你把想法整理成更可靠的研究问题：为什么重要，怎样用证据检验，可能有哪些解释，什么结果会推翻它，下一步该做什么。
-
-### 你可以用它做什么
-
-| 你的状态 | 它会帮你做什么 |
-|---|---|
-| 只有一个模糊兴趣 | 把兴趣拆成可比较的候选问题 |
-| 找到了文献空白 | 判断这个空白是否真的有理论或实践价值 |
-| 已经有一个想法 | 检查重要性、可行性、可证伪性和两周内可做的初步验证 |
-| 想做机制解释 | 拆出竞争性假设和关键判别实验 |
-| 准备 proposal 或基金 | 模拟评审会攻击哪里，并给出修补方式 |
-| 方向依赖近期进展 | 先整理公开来源的领域简报，再定制问题 |
-| 项目卡住了 | 用边界条件、失败信号和条件变化重新定位问题 |
-
-### 它会输出什么
-
-通常会得到一张或几张“好问题卡”。中文用户默认会得到类似这样的本地化卡片：
-
-```markdown
-**暂定题目：** ...
-**核心研究问题：** ...
-**为什么值得做：** ...
-**它挑战了什么默认假设：** ...
-**竞争性解释：** ...
-**关键判别证据或实验：** ...
-**什么结果会推翻它：** ...
-**两周内可做的初步验证：** ...
-**最强评审质疑：** ...
-**下一步动作：** ...
-```
-
-重点不是把话说漂亮，而是让你能判断：这个问题值不值得继续推进。
+## 快速开始
 
 ### 安装
 
@@ -74,7 +43,29 @@ git clone https://github.com/Rimagination/good-question.git ~/.claude/skills/goo
 
 其他 agent 也可以使用：把 `SKILL.md` 当作主流程，把 `references/` 当作按需加载的方法卡即可。
 
-### 快速开始
+装好后先试一个无需上传文件的例子。
+
+```text
+用 $good-question 帮我把“城市绿地更凉”改写成一个可检验的问题。
+我能测地表温度和冠层覆盖度。请比较遮阴与蒸腾两种解释，
+指出还缺什么观测，给出两周内可以试做的方案。
+```
+
+**预期结果**包括一个研究问题、两个解释各自的可检验预测，以及能区分它们的最小补测方案。核对现有观测是否足以支持机制判断。
+
+## 使用案例
+
+### 你可以用它做什么
+
+| 你的状态 | 它会帮你做什么 |
+|---|---|
+| 只有一个模糊兴趣 | 把兴趣拆成可比较的候选问题 |
+| 找到了文献空白 | 判断这个空白是否真的有理论或实践价值 |
+| 已经有一个想法 | 检查重要性、可行性、可证伪性和两周内可做的初步验证 |
+| 想做机制解释 | 拆出竞争性假设和关键判别实验 |
+| 准备 proposal 或基金 | 模拟评审会攻击哪里，并给出修补方式 |
+| 方向依赖近期进展 | 先整理公开来源的领域简报，再定制问题 |
+| 项目卡住了 | 用边界条件、失败信号和条件变化重新定位问题 |
 
 最简单的用法：
 
@@ -121,6 +112,34 @@ git clone https://github.com/Rimagination/good-question.git ~/.claude/skills/goo
 如果你来自生态、遥感、AI4Science、社会科学、生物医学、人文解释型研究或工程系统，先看 [`docs/field-playbooks.md`](docs/field-playbooks.md)。
 
 它不是给 agent 的方法卡，而是给研究者的使用指南：每个领域应该提供什么上下文、常见弱问题是什么、好问题通常长什么样、评审最容易攻击哪里，以及该选择导师/评审/合作者/基金哪种模式。
+
+## 它会输出什么
+
+通常会得到一张或几张“好问题卡”。中文用户默认会得到类似这样的本地化卡片：
+
+```markdown
+**暂定题目：** ...
+**核心研究问题：** ...
+**为什么值得做：** ...
+**它挑战了什么默认假设：** ...
+**竞争性解释：** ...
+**关键判别证据或实验：** ...
+**什么结果会推翻它：** ...
+**两周内可做的初步验证：** ...
+**最强评审质疑：** ...
+**下一步动作：** ...
+```
+
+重点不是把话说漂亮，而是让你能判断：这个问题值不值得继续推进。
+
+## 能力边界
+
+`good-question` 可以帮你把研究问题整理得更清楚、更可检验，但它不是全知百科，不会替你编造领域共识。需要当前领域信息或本地知识不足时，它应该显式进入增强检索，先基于公开来源形成简报，再明确哪些判断来自证据，哪些只是推断。
+它不会把“我没查到”写成“没人做过”，也不会在没有来源时声称某个文献空白、共识或最新趋势已经成立。
+
+它也不会把每个想法都包装成“可做”。如果一个问题只有 novelty、没有受众、无法证伪，或者负结果学不到东西，它会建议重写、搁置或放弃。
+
+## 进阶指南
 
 ### 它如何工作
 
@@ -175,183 +194,11 @@ git clone https://github.com/Rimagination/good-question.git ~/.claude/skills/goo
 | Orchestra Research [10] | 用结构化视角发散，再用严格标准收束 |
 | First-principles literature [11][12][13][14] | 回到基本约束、厘清关键假设，并结合证据、领域规范和竞争性解释检验研究判断 |
 
-### 能力边界
+<a id="references--参考文献"></a>
 
-`good-question` 可以帮你把研究问题整理得更清楚、更可检验，但它不是全知百科，不会替你编造领域共识。需要当前领域信息或本地知识不足时，它应该显式进入增强检索，先基于公开来源形成简报，再明确哪些判断来自证据，哪些只是推断。
-它不会把“我没查到”写成“没人做过”，也不会在没有来源时声称某个文献空白、共识或最新趋势已经成立。
+## 参考文献
 
-它也不会把每个想法都包装成“可做”。如果一个问题只有 novelty、没有受众、无法证伪，或者负结果学不到东西，它会建议重写、搁置或放弃。
-
-<p align="right"><a href="#good-question">回到顶部</a> | <a href="#english">English</a></p>
-
-<a id="english"></a>
-
-## English
-
-`good-question` is a portable agent skill for sharpening research questions.
-
-Use it when you have a direction, a literature gap, a proposal sketch, or several possible ideas, but you are not sure which question is worth real work. It does not simply list ideas. It helps turn a rough direction into a question with stakes, rivals, falsifiers, a feasible pilot, and a clear next move.
-
-### What It Helps With
-
-| Your situation | What it helps you do |
-|---|---|
-| Broad interest | Turn it into comparable candidate questions |
-| Literature gap | Decide whether the gap has real theoretical or practical value |
-| Early idea | Test importance, feasibility, falsifiability, and a two-week pilot |
-| Mechanism question | Build rival hypotheses and discriminating tests |
-| Proposal or grant | Find reviewer objections and repair the weak points |
-| Field depends on recent work | Build a public-source domain brief before question generation |
-| Stalled project | Reframe through boundaries, failure signals, and changed conditions |
-
-### What You Get
-
-The usual output is one or more `Good Question Card`s:
-
-```markdown
-**Working title:** ...
-**Research question:** ...
-**Why it matters:** ...
-**Core assumption challenged:** ...
-**Competing hypotheses:** ...
-**Discriminating observation or experiment:** ...
-**What would falsify it:** ...
-**Two-week pilot:** ...
-**Strongest reviewer objection:** ...
-**Best next action:** ...
-```
-
-The goal is not prettier wording. The goal is a better decision about whether the question deserves your time.
-
-### Installation
-
-Codex:
-
-```bash
-git clone https://github.com/Rimagination/good-question.git ~/.codex/skills/good-question
-```
-
-Claude Code:
-
-```bash
-git clone https://github.com/Rimagination/good-question.git ~/.claude/skills/good-question
-```
-
-Other agents can use `SKILL.md` as the main workflow and `references/` as on-demand method cards.
-
-### Quick Start
-
-Basic use:
-
-```text
-Use $good-question to sharpen this rough idea into a strong research question:
-[your idea]
-```
-
-Better input:
-
-```text
-Field:
-Current idea or confusion:
-Available data / methods / resources:
-Time constraint:
-Target: paper / thesis proposal / grant / pilot / rebuttal
-My biggest concern:
-```
-
-Other useful prompts:
-
-```text
-Use $good-question to stress-test this proposal and identify the objections reviewers are most likely to raise:
-[proposal summary]
-```
-
-```text
-Use $good-question to turn this literature gap into a question with stronger theoretical contribution:
-[gap description]
-```
-
-```text
-Use $good-question to first build a public-source domain brief, then generate candidate questions:
-[field or direction]
-```
-
-```text
-Use $good-question to run a Source Audit before accepting this literature gap and contribution claim:
-[your gap / key claims / source list]
-```
-
-### Field Playbooks
-
-If you work in ecology, remote sensing, AI4Science, social science, biomedicine, humanities, or engineering systems, start with [`docs/field-playbooks.md`](docs/field-playbooks.md).
-
-It is a human-facing guide, not an agent method card. It shows what context to provide, common weak questions in each field, what stronger questions usually look like, likely reviewer objections, and which mode to choose.
-
-### How It Works
-
-The workflow is simple, but strict:
-
-1. Diagnose the starting point: broad interest, gap, idea, proposal, or stalled project.
-2. Infer the working mode: mentor, reviewer, collaborator, or grant.
-3. If field context matters, build a compact domain brief and label claims as source-backed, inference, or unknown.
-4. Load a lightweight domain adapter when ecology, remote sensing, AI4Science, social science, or biomedicine evidence norms matter.
-5. If the user asks for first principles or rule conflicts, use first principles as a calibration layer: check stakes, assumptions, rivals, falsifiers, and evidence boundaries without bypassing source audit, field evidence, or competing hypotheses.
-6. Generate candidates with structured lenses, but do not treat raw ideas as answers.
-7. Converge using importance, feasibility, falsifiability, evidence leverage, and downside learning.
-8. Rewrite weak forms such as topics, methods, benchmarks, and gaps into actual questions.
-9. Run an editor-desk reject gate before recommending finalists.
-
-### What Counts As A Good Question
-
-In this project, a good question should pass at least seven checks:
-
-1. **It matters.** Answering it changes theory, method, practice, policy, or the next research step.
-2. **It is specific.** It is not just a broad topic; evidence can touch it.
-3. **It has rivals.** At least two plausible explanations could compete.
-4. **It can fail.** Some result could weaken, revise, or kill the idea.
-5. **It is feasible enough.** A credible pilot can start under real constraints.
-6. **It teaches even when negative.** Failure still clarifies a boundary, mechanism, or method.
-7. **It is grounded when context matters.** If the question depends on the current state of a field, it traces back to public sources or is clearly labeled as inference.
-
-### How First Principles Helps The Project
-
-In `good-question`, first-principles thinking is not a new master rule. It helps users reduce a research idea to the basic judgments that matter: why it is worth doing, which claims are assumptions, which claims have evidence, what would overturn the idea, and what the smallest useful next test would be.
-
-It helps the project in three practical ways:
-
-- **Keeps questions lean:** turns broad directions into specific questions evidence can touch.
-- **Exposes hidden assumptions:** separates real constraints, contestable assumptions, and source-backed claims.
-- **Preserves alternatives:** keeps rival explanations and falsifying tests in view instead of producing one elegant answer.
-
-This fits the existing system: first principles vary across scientific fields [11][12], and principle-based reasoning still needs fallibilism and empirical checks [13]. So this project uses first principles alongside strong inference, problematization, and source audit, not as a replacement for them [4][5][14].
-
-### Method Sources
-
-This is not just a prompt bundle. It turns research-method advice from reliable sources into reusable agent workflow:
-
-| Source line | What this project uses |
-|---|---|
-| Alon, Fischbach, Stanford Engineering [1][2][3] | Problem choice is trainable: compare questions, surface traps, and avoid method-first projects |
-| Platt [4] | Strong questions create rival hypotheses and discriminating tests |
-| Alvesson & Sandberg [5] | Move beyond gap-spotting by challenging assumptions |
-| Heilmeier Catechism [6] | Proposals need clear goals, audience, risks, success criteria, and failure criteria |
-| Hamming, Nielsen [7][8] | Research taste comes from important-problems lists and attackable openings |
-| Peters [9] | Good questions often emerge through iterative rewriting of literature, uncertainty, and constraints |
-| Orchestra Research [10] | Diverge with structured lenses, then converge with strict standards |
-| First-principles literature [11][12][13][14] | Return to basic constraints, clarify key assumptions, and test research judgments against evidence, disciplinary norms, and competing explanations |
-
-### Limits
-
-`good-question` can make a question sharper, but it is not an omniscient encyclopedia and should not invent field consensus. When current field context matters or local knowledge is insufficient, it should explicitly enter enhanced retrieval, build a public-source brief first, and label what is evidence versus inference.
-It should not turn "I did not find work on X" into "nobody has studied X", and it should not assert a literature gap, consensus, or latest trend without sources.
-
-It also should not make every idea look viable. If a candidate is only novel, has no audience, cannot fail, or teaches nothing when negative, it should be rewritten, parked, or discarded.
-
-<p align="right"><a href="#good-question">Back to top</a> | <a href="#zh-cn">中文</a></p>
-
-## References / 参考文献
-
-The references below are cited as methodological sources for the skill, not as decoration.
+下列文献是本技能的方法来源。
 
 1. Alon, U. (2009). How to choose a good scientific problem. *Molecular Cell, 35*(6), 726-728. https://doi.org/10.1016/j.molcel.2009.09.013
 2. Fischbach, M. A. (2024). Problem choice and decision trees in science and engineering. *Cell, 187*(10), 2363-2367. https://doi.org/10.1016/j.cell.2024.03.012
@@ -367,3 +214,9 @@ The references below are cited as methodological sources for the skill, not as d
 12. Hendry, R. F. (2021). Elements and (first) principles in chemistry. *Synthese, 198*, 3391-3411. https://doi.org/10.1007/s11229-019-02312-8
 13. Hoover, K. D. (2021). First principles, fallibilism, and economics. *Synthese, 198*, 3309-3327. https://doi.org/10.1007/s11229-018-02021-8
 14. Tan, J., & Xiao, X. (2025). Harness first-principles thinking in problem-based learning for chemical education. *Journal of Chemical Education, 102*(2), 943-947. https://doi.org/10.1021/acs.jchemed.4c01178
+
+<p align="right"><a href="#good-question">回到顶部</a></p>
+
+<a id="english"></a>
+
+[Read in English →](./README.en.md)
