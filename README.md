@@ -1,3 +1,10 @@
+<p align="center">
+<picture>
+  <source srcset="assets/good-question-integrated-banner-1280.webp" type="image/webp">
+  <img src="assets/good-question-integrated-banner-1280.png" alt="Good Question hero" width="920">
+</picture>
+</p>
+
 # Good Question
 
 **简体中文** · [English](./README.en.md)
@@ -9,11 +16,6 @@
 **把选题变成能用证据检验的科研问题。** 例如，观察到城市绿地更凉，下一步该怎么区分遮阴和蒸腾的作用？
 
 [快速开始](#快速开始) · [使用案例](#使用案例) · [能力边界](#能力边界) · [参考文献](#参考文献)
-
-<picture>
-  <source srcset="assets/good-question-integrated-banner-1280.webp" type="image/webp">
-  <img src="assets/good-question-integrated-banner-1280.png" alt="Good Question hero" width="1280">
-</picture>
 
 <p align="center">
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-1F5E4A?style=for-the-badge">

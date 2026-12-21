@@ -1,3 +1,10 @@
+<p align="center">
+<picture>
+  <source srcset="assets/good-question-integrated-banner-1280.webp" type="image/webp">
+  <img src="assets/good-question-integrated-banner-1280.png" alt="Good Question hero" width="920">
+</picture>
+</p>
+
 # Good Question
 
 [简体中文](./README.md) · **English**
@@ -5,11 +12,6 @@
 **Turn a research idea into a testable question.** For example, if urban parks are cooler, what observations would distinguish shade from transpiration? Ask Good Question to compare the hypotheses and propose a first test.
 
 [Quick start](#quick-start) · [Examples](#examples) · [Limits](#limits) · [References](#references)
-
-<picture>
-  <source srcset="assets/good-question-integrated-banner-1280.webp" type="image/webp">
-  <img src="assets/good-question-integrated-banner-1280.png" alt="Good Question hero" width="1280">
-</picture>
 
 <p align="center">
   <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-1F5E4A?style=for-the-badge">
